@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN" id="top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamako的个人空间</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 背景装饰 -->
+    <div class="bg-decoration">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#top" class="nav-link active">关于我</a></li>
+                <li><a href="#videos" class="nav-link">视频</a></li>
+                <li><a href="#records" class="nav-link">记录</a></li>
+                <li><a href="#essays" class="nav-link">随笔</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 关于我板块 -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <!-- 个人信息卡片 -->
+            <div class="profile-card">
+                <div class="profile-header">
+                    <a href="https://space.bilibili.com/498217103?spm_id_from=333.1007.0.0" target="_blank" class="avatar-link">
+                        <div class="avatar-container">
+                            <img src="avatar.png" alt="个人头像" class="avatar" id="avatarImg">
+                        </div>
+                    </a>
+                    <div class="profile-info">
+                        <h1 class="profile-name">姜禾</h1>
+                        <p class="profile-bio">那么多的早安想让你知道也不想让你知道</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 视频 -->
+            <div id="videos" class="content-section">
+                <div class="section-header">
+                    <div class="videos-title">视频</div>
+                </div>
+                <div class="video-grid" id="myVideos">
+                    <!-- B站视频卡片 -->
+                    <div class="video-card">
+                        <a href="https://www.bilibili.com/video/BV1cX3neEExK/" target="_blank" class="video-link">
+                            <div class="video-cover">
+                                <img src="video1-cover.png" alt="一个平常的夜晚" onerror="this.src='https://via.placeholder.com/672x378/FF69B4/FFFFFF?text=视频1'">
+                                <div class="play-icon">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">一个平常的夜晚</h3>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-play-circle"></i> 244</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="video-card">
+                        <a href="https://www.bilibili.com/video/BV1e841167ay/" target="_blank" class="video-link">
+                            <div class="video-cover">
+                                <img src="video2-cover.png" alt="白城沙滩" onerror="this.src='https://via.placeholder.com/672x378/4A90E2/FFFFFF?text=视频2'">
+                                <div class="play-icon">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">白城沙滩</h3>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-play-circle"></i> 436</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="video-card">
+                        <a href="https://www.bilibili.com/video/BV1BT4y1c7G8/" target="_blank" class="video-link">
+                            <div class="video-cover">
+                                <img src="video3-cover.png" alt="东极岛旅拍" onerror="this.src='https://via.placeholder.com/672x378/FF69B4/FFFFFF?text=视频3'">
+                                <div class="play-icon">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">【Samphotograph】 东极岛旅拍，电影感短片，Sony α6400 &Moza</h3>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-play-circle"></i> 34.0万</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 记录板块 -->
+    <section id="records" class="records-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="records-title">记录</div>
+            </div>
+            <div class="records-grid">
+                <!-- 武汉相册 -->
+                <div class="record-card" data-city="wuhan">
+                    <div class="record-cover">
+                        <img src="wuhan5.jpg" alt="武汉" class="cover-image">
+                        <div class="city-label city-wuhan">武汉</div>
+                    </div>
+                </div>
+                
+                <!-- 重庆相册 -->
+                <div class="record-card" data-city="chongqing">
+                    <div class="record-cover">
+                        <img src="chongqing4.jpg" alt="重庆" class="cover-image">
+                        <div class="city-label city-chongqing">重庆</div>
+                    </div>
+                </div>
+                
+                <!-- 成都相册 -->
+                <div class="record-card" data-city="chengdu">
+                    <div class="record-cover">
+                        <img src="chengdu4.jpg" alt="成都" class="cover-image">
+                        <div class="city-label city-chengdu">成都</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 随笔板块 -->
+    <section id="essays" class="essays-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="essays-title">随笔</div>
+            </div>
+            <div class="essays-grid">
+                <!-- 随笔卡片 - 按时间从旧到新排序 -->
+                <div class="essay-card" data-essay="essay2">
+                    <div class="essay-cover">
+                        <div class="essay-overlay">
+                            <div class="essay-date">2025.06.09</div>
+                            <h3 class="essay-title">夏帆</h3>
+                            <p class="essay-excerpt">最后留在记忆深处的总是些虚无缥缈的东西，就像你记住一个人往往不是因为她的美...</p>
+                            <button class="essay-read-more">阅读更多 →</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="essay-card" data-essay="essay1">
+                    <div class="essay-cover">
+                        <div class="essay-overlay">
+                            <div class="essay-date">2026.01.17</div>
+                            <h3 class="essay-title">想你的时候我不想你</h3>
+                            <p class="essay-excerpt">嗯<br>外面一直下着雨呢<br>却好像我的五脏六腑平铺开来晾晒着太阳...</p>
+                            <button class="essay-read-more">阅读更多 →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 随笔窗口容器（动态创建） -->
+    <div id="essayWindowsContainer"></div>
+
+    <!-- 图片画廊模态框 -->
+    <div id="imageGallery" class="image-gallery-modal">
+        <div class="gallery-header">
+            <h2 class="gallery-title" id="galleryTitle">武汉</h2>
+            <button class="gallery-close" id="galleryClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="gallery-container">
+            <button class="gallery-nav gallery-prev" id="galleryPrev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="gallery-viewport">
+                <div class="gallery-track" id="galleryTrack">
+                    <!-- 图片将通过JavaScript动态添加 -->
+                </div>
+            </div>
+            <button class="gallery-nav gallery-next" id="galleryNext">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        <div class="gallery-counter">
+            <span id="currentIndex">1</span> / <span id="totalImages">9</span>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>@2026 Tamako.made with</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
